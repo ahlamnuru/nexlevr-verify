@@ -1,0 +1,7 @@
+[
+  { "id": "NXL-0001", "name": "Sample Student One", "role": "AI-Native Full Stack", "issued": "2026-11-20" },
+  { "id": "NXL-0002", "name": "Sample Student Two", "role": "Design", "issued": "2026-11-22" },
+  { "id": "NXL-0003", "name": "Sample Student Three", "role": "Data", "issued": "2026-11-25" },
+  { "id": "NXL-0004", "name": "Sample Student Four", "role": "Product", "issued": "2026-12-01" },
+  { "id": "NXL-0005", "name": "Sample Student Five", "role": "AI-Native Full Stack", "issued": "2026-12-05" }
+]
