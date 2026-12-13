@@ -9,7 +9,7 @@ export async function GET(request: NextRequest) {
   if (!id) {
     return NextResponse.json(
       { valid: false, error: "Enter a valid certificate ID, like NXL-0001." },
-      { status: 400 }
+      { status: 400 },
     );
   }
 
@@ -18,12 +18,12 @@ export async function GET(request: NextRequest) {
   if (!cert) {
     return NextResponse.json(
       { valid: false, error: "No certificate found for this ID." },
-      { status: 404 }
+      { status: 404 },
     );
   }
 
   return NextResponse.json(
     { valid: true, certificate: cert },
-    { headers: { "Cache-Control": "no-store" } }
+    { headers: { "Cache-Control": "no-store" } },
   );
 }
